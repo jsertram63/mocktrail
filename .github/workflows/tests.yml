@@ -16,9 +16,7 @@ jobs:
 
       - name: Installer Flutter
         uses: subosito/flutter-action@v2
-        with:
-          flutter-version: '3.24.0'
-          channel: 'stable'
+     
 
       - name: Installer les dépendances
         run: flutter pub get
