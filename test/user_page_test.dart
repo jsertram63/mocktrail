@@ -53,6 +53,7 @@ void main() {
   // ACT : appuyer sur le bouton
   await tester.tap(find.text('Charger utilisateur'));
   await tester.pumpAndSettle();
+  
 
   // ASSERT : le message d'erreur s'affiche
   expect(find.text('Erreur de chargement'), findsOneWidget);
