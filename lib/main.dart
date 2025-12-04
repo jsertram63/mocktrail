@@ -18,7 +18,7 @@ void main() {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Mocktail Tuto',
+      title: 'Mocktail Tuto -',
       home: UserPage(userService: userService),
     );
   }
